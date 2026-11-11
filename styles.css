@@ -587,3 +587,107 @@ body {
 }
 .tag-upcoming { background: var(--sand); color: #1b1b1b; }
 .tag-past { background: rgba(255,255,255,0.12); color: var(--text-muted); }
+
+/* Math study helpers (Mission 2: Ratios) */
+.study-content table.ratio-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0 16px;
+  background: var(--navy);
+  border-radius: 10px;
+  overflow: hidden;
+  font-size: 1.02rem;
+}
+.study-content table.ratio-table th,
+.study-content table.ratio-table td {
+  border: 1px solid rgba(43,181,160,0.3);
+  padding: 8px 10px;
+  text-align: center;
+}
+.study-content table.ratio-table th {
+  color: var(--sand);
+  background: rgba(43,181,160,0.12);
+  font-weight: 700;
+}
+.watch-out {
+  margin: 14px 0;
+  padding: 14px;
+  background: rgba(232,196,122,0.12);
+  border-radius: 12px;
+  border-left: 4px solid var(--amber);
+  font-size: 0.98rem;
+}
+.watch-out strong { color: var(--sand); }
+.tip-box {
+  margin: 14px 0;
+  padding: 14px;
+  background: rgba(43,181,160,0.1);
+  border-radius: 12px;
+  border: 1px solid rgba(43,181,160,0.3);
+  font-size: 0.98rem;
+}
+.tip-box strong { color: var(--sand); }
+.tip-box ul { margin: 8px 0 0 1.1em; }
+.dnl {
+  margin: 16px 0;
+  padding: 14px 12px 20px;
+  background: var(--navy);
+  border-radius: 12px;
+}
+.dnl-caption {
+  color: var(--teal);
+  font-weight: 700;
+  font-size: 0.95rem;
+  margin: 10px 0 6px;
+}
+.dnl-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  position: relative;
+  border-top: 3px solid var(--sand);
+  margin: 18px 4px 28px;
+}
+.dnl-tick {
+  position: relative;
+  width: 2px;
+  height: 12px;
+  background: var(--sand);
+  margin-top: -7.5px;
+}
+.dnl-tick b {
+  position: absolute;
+  top: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: var(--text);
+  font-weight: 700;
+  font-size: 0.95rem;
+  white-space: nowrap;
+}
+.tape { margin: 14px 0 6px; }
+.tape-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 8px 0;
+  flex-wrap: wrap;
+}
+.tape-label {
+  flex: 0 0 64px;
+  color: var(--teal);
+  font-weight: 700;
+}
+.tape-box {
+  border: 2px solid var(--teal);
+  background: rgba(43,181,160,0.12);
+  color: var(--text);
+  font-weight: 700;
+  padding: 10px 12px;
+  min-width: 2.4em;
+  text-align: center;
+  border-radius: 6px;
+}
+.tape-total { margin-left: 4px; color: var(--sand); font-weight: 700; }
+.steps { margin: 0 0 12px 1.2em; }
+.steps li { margin-bottom: 6px; }
